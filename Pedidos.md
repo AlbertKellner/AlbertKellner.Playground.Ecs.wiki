@@ -100,3 +100,16 @@ Crie uma action para rodar esse teste quando abrir ou atualizar um pull request
 Duplique a feature de GetByIdToDoItem, adicionando a palavra “Old” após todas as palavras “ToDoItem”
 ```
 
+## Pedido 16
+```
+Crie um teste de performance para GetByIdToDoItemOldUseCaseHandler idêntico ao GetByIdToDoItemUseCaseHandler
+```
+## Pedido 17
+```
+Ps 2 testes de performance devem estar no mesmo arquivo de execução para criar um comparativo
+```
+
+## Pedido 18
+```
+Os testes estao quebrando, corrija
+```
