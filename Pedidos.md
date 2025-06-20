@@ -143,3 +143,8 @@ Alterando somente a classe GetByIdToDoItemUseCaseHandler, melhore sua performanc
 ```
 Alterando o que for necessario, melhore sua performance da classe GetByIdToDoItemUseCaseHandler. Antes de fazer commit, sempre rode o teste de performance e exiba os resultados
 ```
+
+## Pedido 23
+```
+Para tentar maximizar o desempenho, utilize memory cache
+```
